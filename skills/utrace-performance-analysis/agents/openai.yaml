@@ -1,0 +1,4 @@
+interface:
+  display_name: "UTrace Performance Analysis"
+  short_description: "Unreal Insights frame timing and memory growth analysis"
+  default_prompt: "Use $utrace-performance-analysis to investigate timing or memory growth in this Unreal trace."

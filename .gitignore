@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.bak-*
+*.log
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.db
+.codex_tmp/
+codex_output/

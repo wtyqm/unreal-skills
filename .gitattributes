@@ -1,0 +1,3 @@
+# Preserve original LF/CRLF and script encoding on checkout.
+* -text
+*.vsix binary
